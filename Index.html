@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arya Devan | Portfolio</title>
+    <style>
+        /* General Styles */
+        :root {
+            --primary-color: #0f172a; /* Deep Navy Blue */
+            --secondary-color: #334155; /* Slate Grey */
+            --accent-color: #2563eb; /* Royal Blue */
+            --text-light: #f8fafc;
+            --text-dark: #333333;
+            --bg-light: #ffffff;
+            --bg-grey: #f1f5f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--primary-color);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: var(--text-light);
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            margin-left: 20px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            color: #cbd5e1;
+            max-width: 600px;
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Sections General */
+        section {
+            padding: 80px 10%;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+        }
+
+        /* About Section */
+        #about {
+            background-color: var(--bg-light);
+        }
+
+        /* Experience & Education Cards */
+        .timeline-item {
+            background: white;
+            padding: 25px;
+            border-left: 4px solid var(--accent-color);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            border-radius: 0 5px 5px 0;
+        }
+
+        .timeline-item h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .timeline-item .date {
+            color: #64748b;
+            font-size: 0.9rem;
+            font-style: italic;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Skills Section */
+        #skills {
+            background-color: var(--bg-grey);
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Contact Section */
+        #contact {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        #contact h2 {
+            color: var(--text-light);
+            border-bottom: 3px solid var(--text-light);
+        }
+
+        .contact-info {
+            font-size: 1.2rem;
+            margin-top: 30px;
+        }
+
+        .social-link {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #020617;
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            section { padding: 60px 5%; }
+            nav { flex-direction: column; gap: 10px; }
+            .nav-links a { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Arya Devan</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header>
+        <h1>Hi, I'm Arya Devan</h1>
+        <p>BCA Student | Data Analytics Enthusiast | Software Developer</p>
+        <p style="font-size: 1.1rem; margin-top: 10px;">Seeking opportunities to leverage my skills in Python, SQL, and Data Analysis.</p>
+        <a href="#contact" class="cta-button">Get In Touch</a>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a dedicated 3rd-year Bachelor of Computer Applications student with a strong passion for technology and data. 
+            My academic journey has equipped me with a robust foundation in programming logic and database management.
+        </p>
+        <p>
+            Currently interning at <strong>IIT Palakkad</strong>, I am bridging the gap between theoretical knowledge and practical application. 
+            I actively seek challenges that allow me to grow as a professional in <strong>Data Analytics</strong>, <strong>Programming</strong>, and <strong>Network Security</strong>.
+        </p>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section id="experience" style="background-color: white;">
+        <h2>Experience & Certification</h2>
+        
+        <div class="timeline-item">
+            <h3>Internship at IIT Palakkad</h3>
+            <span class="date">Current - Ongoing</span>
+            <p>Working on cutting-edge research projects utilizing programming tools and data handling techniques. Collaborating with senior researchers to streamline processes.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Data Analytics Add-on Course</h3>
+            <span class="date">Srishti Innovative School of Design</span>
+            <p>Completed a specialized course focused on modern data analytics methodologies, visualization, and interpretation.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Online Add-on Courses</h3>
+            <span class="date">IIT Bombay</span>
+            <ul>
+                <li><strong>E-SIM:</strong> Understanding digital security and simulation.</li>
+                <li><strong>GIMP:</strong> Mastering open-source image editing and graphic manipulation.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">C Programming</div>
+            <div class="skill-tag">SQL (Database Management)</div>
+            <div class="skill-tag">MS Excel (Advanced)</div>
+            <div class="skill-tag">Data Analytics</div>
+            <div class="skill-tag">Computer Networking</div>
+            <div class="skill-tag">GIMP / Graphic Tools</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <p>I am currently looking for full-time roles or further internships in Data Analytics and Development.</p>
+        
+        <div class="contact-info">
+            <p><strong>Phone:</strong> <br> <a href="tel:+917012153025">+91 70121 53025</a></p>
+            
+            <p style="margin-top: 20px;"><strong>LinkedIn:</strong><br> 
+            <a href="https://www.linkedin.com/in/aryadevan-profile" target="_blank" class="social-link">
+                linkedin.com/in/aryadevan-profile (Official Profile)
+            </a>
+            </p>
+
+            <p style="margin-top: 20px;"><strong>Email:</strong><br> 
+            <a href="mailto:arya.devan@example.com" class="social-link">arya.devan@example.com</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Arya Devan. All rights reserved.</p>
+        <p>Hosted via GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
